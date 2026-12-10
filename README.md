@@ -284,8 +284,8 @@ Navigation and the four papers the implementation is based on.
 Requires **Python 3.10**.
 
 ```bash
-git clone https://github.com/gusaindisha2004/neural-style-transfer-adain.git
-cd neural-style-transfer-adain
+git clone https://github.com/CodeWithPrince989/neural-style-transfer-adain.git
+cd Neural_Style_Transfer_with_AdaIN
 ```
 
 Create the virtual environment **outside** the project directory on Windows. PyTorch has
